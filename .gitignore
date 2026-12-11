@@ -1,0 +1,15 @@
+*
+!mjmodel.mjb
+!MJMODEL.TXT
+!g1_walk_stable_log.csv
+!MJDATA.TXT
+!mjmodel.xml
+!scripts/
+scripts/*
+!scripts/g1_walk_stable_log.csv
+!scripts/g1_walk_log.csv
+!scripts/g1_walk.py
+!scripts/g1_stand_test.py
+!README.md
+!implementation.txt
+!.gitignore
